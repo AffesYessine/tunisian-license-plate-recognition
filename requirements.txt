@@ -1,0 +1,14 @@
+ultralytics==8.2.0
+roboflow==1.1.34
+torch
+torchvision
+transformers>=4.45.0
+accelerate
+peft
+qwen-vl-utils
+pillow
+opencv-python
+pandas
+openpyxl
+tqdm
+gradio
